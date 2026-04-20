@@ -1,0 +1,28 @@
+[
+  {
+        "name": "CollectorSquare",
+        "url": "https://www.collectorsquare.com/de/taschen/?limit=120",
+        "selectors": {
+            "lista": "ul.product-list-ul",
+            "product": "li.product[data-product-code]",
+            "brand": "span[itemprop='brand']",
+            "name": "span[itemprop='name']",
+            "price": "span[itemprop='price']",
+            "id": "data-product-code"
+        },
+        "next_page": "a[rel='next']"
+    },
+  {
+        "name": "Wardow",
+        "url": "https://www.wardow.com/collections/taschen",
+        "selectors": {
+            "lista": "ul.product-grid",
+            "product": "li.product-grid__item",
+            "brand": "div.group-block-content div.text-block:first-child p strong",
+            "name": "div.group-block-content div.text-block:nth-child(2) p",
+            "price": "div.group-block-content product-price span.price",
+            "id": "data-product-id"
+        },
+        "next_page": "a[aria-label='Weiter']"
+    }
+]
